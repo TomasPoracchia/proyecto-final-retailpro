@@ -4,8 +4,8 @@ Repositorio del proyecto de análisis de datos para **RetailPro** sobre la base 
 
 ## Estructura del repositorio
 
-- `modulo-3/ventas_tech_db.sql`: Script DDL y DML para crear las 4 tablas (`categorias`, `clientes`, `productos`, `ventas`), insertar los 25 registros iniciales y validar la carga.
-- `modulo-4/m4_consultas_negocio.sql`: Consultas SQL de negocio (resumen mensual, ranking de productos, clientes recurrentes y comparativa contra el promedio de facturación) con hallazgos principales.
+- `modulo-3/ventas_tech_db.sql`: Script DDL y DML para crear las 4 tablas (`categorias`, `clientes`, `productos`, `ventas`)
+- `modulo-4/m4_consultas_negocio.sql`: Consultas SQL de negocio (resumen mensual, ranking de productos, clientes recurrentes y comparativa contra el promedio de facturación)
 
 ## Pasos de ejecución (SQL Server / SSMS)
 
